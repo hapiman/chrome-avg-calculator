@@ -1,0 +1,96 @@
+.avg-calc-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 2147483646;
+  cursor: crosshair;
+  background: rgba(0, 0, 0, 0.3);
+  transition: background 0.2s;
+}
+
+.avg-calc-selection {
+  position: fixed;
+  border: 2px dashed #4a90d9;
+  background: rgba(74, 144, 217, 0.1);
+  z-index: 2147483647;
+  pointer-events: none;
+}
+
+.avg-calc-tooltip {
+  position: fixed;
+  z-index: 2147483647;
+  background: rgba(0, 0, 0, 0.78);
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-family: system-ui, sans-serif;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+/* Result panel */
+.avg-calc-result-panel {
+  position: fixed;
+  z-index: 2147483647;
+  width: 190px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.18), 0 0 0 1px rgba(0,0,0,0.06);
+  padding: 14px 16px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  color: #1a1a1a;
+  animation: avg-calc-fadein 0.15s ease;
+}
+
+@keyframes avg-calc-fadein {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.avg-calc-result-empty {
+  color: #999;
+  text-align: center;
+  padding: 4px 0;
+}
+
+.avg-calc-result-header {
+  font-weight: 600;
+  font-size: 13px;
+  color: #4a90d9;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.avg-calc-result-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.avg-calc-result-table td {
+  padding: 4px 0;
+}
+
+.avg-calc-result-table td:first-child {
+  color: #666;
+}
+
+.avg-calc-result-table td:last-child {
+  text-align: right;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.avg-calc-result-hint {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #eee;
+  font-size: 11px;
+  color: #aaa;
+  text-align: center;
+}
